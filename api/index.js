@@ -14,6 +14,16 @@ app.get('/', async (req, res) => {
     }
 });
 
+// get  only hello word react
+app.get('/hello', async (req, res) => {
+    try {
+        return res.status(200).json({ msg: "Hello gyanvi digital gkp" });
+    } catch (error) {
+        console.error("Error from GET API", error);
+        res.status(500).send("Internal Server Error");
+    }
+});
+
 const port = 5000;
 
 // Wait for DB connection before starting server
